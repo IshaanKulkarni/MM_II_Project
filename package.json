@@ -1,0 +1,10 @@
+{
+  "name": "paperboat-ab-study",
+  "private": true,
+  "type": "module",
+  "description": "Randomised A/B advertising experiment (MBA research project) for Netlify",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  },
+  "engines": { "node": ">=20" }
+}
